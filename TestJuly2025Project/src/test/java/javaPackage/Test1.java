@@ -15,6 +15,7 @@ public class Test1 {
 	 driver.get("https://www.google.com/");
 	 System.out.println("Hello Maven");
 	 System.out.println(("Hello TestNg"));
+	 System.out.println("Hello GitHub");
 	 
  }
 }
