@@ -16,6 +16,7 @@ public class Test1 {
 	 System.out.println("Hello Maven");
 	 System.out.println(("Hello TestNg"));
 	 System.out.println("Good morning GitHub");
+	 System.out.println("Hello a Branch");
 	 
  }
 }
